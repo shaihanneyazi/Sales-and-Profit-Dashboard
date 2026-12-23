@@ -40,5 +40,3 @@ An interactive business intelligence dashboard built to track sales performance,
 - **Volume concentration:** Office Supplies accounts for roughly three-fifths (`60.42%`) of quantity volume, with Binders and Paper anchoring demand.
 - **Multi-dimensional slicing:** Combining Year, Quarter, Customer Name, Product Name, and Profit Metric allows quick drill-downs from macro totals (`1.93M`) to individual product lines.
 - **Visual polish note:** If publishing to recruiters, consider tightening a few minor visual details before final export—such as overlapping/clipped labels on the donut chart, formatting the `Profit by Sales` trendline so spikes are easier to read, and matching the exact report file format (`.pbix` or workbook) in the repo.
-
-## Suggested Repository Structure
