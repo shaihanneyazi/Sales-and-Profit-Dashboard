@@ -4,7 +4,8 @@ An interactive business intelligence dashboard built to track sales performance,
 
 ## Dashboard Preview
 
-https://github.com/shaihanneyazi/Sales-and-Profit-Dashboard/blob/main/sales%20and%20profit%20dashboard.png?raw=true
+<img width="914" height="504" alt="sales and profit dashboard" src="https://github.com/user-attachments/assets/7e144eb2-341c-4d56-83e6-8b16c2c308ff" />
+
 
 ## Key Metrics (Snapshot)
 
