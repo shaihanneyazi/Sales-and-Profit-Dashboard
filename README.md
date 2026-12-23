@@ -4,7 +4,7 @@ An interactive business intelligence dashboard built to track sales performance,
 
 ## Dashboard Preview
 
-![Sales and Profit Dashboard]sales and profit dashboard.png
+sales and profit dashboard.png
 
 ## Key Metrics (Snapshot)
 
